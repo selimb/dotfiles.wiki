@@ -1,0 +1,19 @@
+# Essential
+
+1. 1Password
+2. `homebrew`
+3. 1Password CLI
+   - 1Password desktop integration
+   - SSH Agent
+
+# Finder
+
+- General
+  - New Finder windows show: HOME
+- Tags: remove all that
+- Sidebar:
+  - Add Home
+  - Remove tags
+- Advanced:
+  - Show all filename extensions
+  - Perform search in current folder
