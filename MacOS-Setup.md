@@ -17,3 +17,8 @@
 - Advanced:
   - Show all filename extensions
   - Perform search in current folder
+
+# Dotfiles
+
+- Clone this repo and run `./scripts/bootstrap`.
+- Install `asdf`.
