@@ -22,3 +22,8 @@
 
 - Clone this repo and run `./scripts/bootstrap`.
 - Install `asdf`.
+
+# Visual Studio Code
+
+- Install
+- Sync (use MS account)
