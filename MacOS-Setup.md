@@ -28,3 +28,7 @@
 
 - Install
 - Sync (use MS account)
+
+# Terminal
+
+- [Use option as meta key](https://apple.stackexchange.com/a/266541) to enable `Option + .`
