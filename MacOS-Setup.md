@@ -2,6 +2,7 @@
 
 1. 1Password
 2. `homebrew`
+   - `brew install coreutils` (for `gls`)
 3. 1Password CLI
    - 1Password desktop integration
    - SSH Agent
