@@ -3,7 +3,7 @@
 1. 1Password
 2. `homebrew`
    - `brew install coreutils` (for `gls`)
-   - `brew install tmux`
+   - `brew install tmux xclip`
 3. 1Password CLI
    - 1Password desktop integration
    - SSH Agent
