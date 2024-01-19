@@ -8,6 +8,13 @@
    - 1Password desktop integration
    - SSH Agent
 
+# General
+
+From https://www.howtogeek.com/267463/how-to-enable-key-repeating-in-macos/:
+```
+defaults write -g ApplePressAndHoldEnabled -bool false
+```
+
 # Finder
 
 - General
