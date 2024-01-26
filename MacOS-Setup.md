@@ -7,6 +7,7 @@
 3. 1Password CLI
    - 1Password desktop integration
    - SSH Agent
+4. [Rectangle](https://rectangleapp.com/)
 
 # General
 
